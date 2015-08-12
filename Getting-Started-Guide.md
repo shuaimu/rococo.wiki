@@ -65,7 +65,7 @@ This will launch a trial of two servers both located at localhost. It is equival
 ````
 
 The tpccd-sample.xml contains most of the configurations in the trial, including number of servers, number of coordinators(clients), the kind of benchmark to run, etc. Generally the contents can explain itself. Another file, hosts-local, is a mapping from hostname used in the former configuration file to the real address that can be used as network message passing. 
-````
+
 
 If the trial runs successfully, you should see information such as these scrolling on the screen:
 
