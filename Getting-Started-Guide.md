@@ -1,7 +1,7 @@
 Getting Started (to this trap) Guide 
 ========
 
-I currently use Ubuntu 15.04 to develop. Recent Ubuntu versions (>14.04) should also work. Other Debian-based distros should work with no or minor adaption. If you are using other distros, bless you..
+I currently use Ubuntu 15.04 to develop. Recent Ubuntu versions (>=14.04) should also work. Other Debian-based distros should work with no or minor adaption. If you are using a older version of Ubuntu such as 12.04, you need to update g++/clang++ to a c++11 compatible version. 
 
 Retrieve sources
 --------
@@ -14,7 +14,7 @@ git clone --recursive https://github.com/msmummy/rococo.git
 Install Dependency
 --------
 Rococo requires the following software packages which can be installed via apt-get or pip.
- * clang
+ * g++ >=4.8, or clang++ >=3.6 (w/ libc++)
  * pkg-config
  * boost
  * apache portable runtime
