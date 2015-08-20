@@ -19,10 +19,21 @@ Rococo requires the following software packages which can be installed via apt-g
  * boost
  * apache portable runtime
  * python-dev
- * tcmalloc
+ * google-perftools
  * (python) tabulate
 
+On my desktop with Ubuntu 15.04, executing the following commands will add all above packages:
 
+````bash
+sudo apt-get install -y build-essential
+sudo apt-get install -y clang
+sudo apt-get install -y libapr1-dev libaprutil1-dev
+sudo apt-get install -y libboost-dev
+sudo apt-get install -y libgoogle-perftools-dev
+sudo apt-get install -y python-dev
+sudo apt-get install -y python-pip
+pip install --user tabulate
+````
 Compile
 -------
 
