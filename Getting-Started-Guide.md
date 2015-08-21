@@ -25,6 +25,7 @@ Rococo requires the following software packages which can be installed via apt-g
 On my desktop with Ubuntu 15.04, executing the following commands will add all above packages:
 
 ````bash
+sudo apt-get update
 sudo apt-get install -y build-essential
 sudo apt-get install -y clang
 sudo apt-get install -y libapr1-dev libaprutil1-dev
