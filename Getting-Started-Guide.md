@@ -40,7 +40,7 @@ pip install --user tabulate
 Compile
 -------
 
-Rococo uses the good [waf](https://waf.io/) as building system. (Notice: there is CMake file which I only used to drive a CMake-based IDE such Clion, thus it is not sufficient to build the system.)
+Rococo uses the good [waf](https://waf.io/) as building system. (Notice: there is a CMakeLists.txt file which I only use to drive a CMake-based IDE such Clion, thus it is not sufficient to build the system.)
 
 To compile, first step is to check for library dependency and other stuff.
 
