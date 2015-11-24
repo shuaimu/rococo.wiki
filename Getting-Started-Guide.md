@@ -34,6 +34,9 @@ sudo apt-get install -y clang
 sudo apt-get install -y libapr1-dev libaprutil1-dev
 sudo apt-get install -y libboost-all-dev
 sudo apt-get install -y libgoogle-perftools-dev
+sudo apt-get install -y libprotobuf-dev
+sudo apt-get install -y protobuf-compiler
+sudo apt-get install -y libzmq3-dev
 sudo apt-get install -y libyaml-cpp-dev
 sudo apt-get install -y python-dev
 sudo apt-get install -y python-pip
