@@ -1,4 +1,4 @@
-Getting Started (to this trap) Guide 
+Setup guide
 ========
 
 I currently use Ubuntu 15.04 to develop. Recent Ubuntu versions (>=14.04) should also work. Other Debian-based distros should work with no or minor adaption. If you are using or testing on an older version such as 12.04, you probably need to upgrade g++/clang++ to a c++11 compatible version. (See the travis-ci configuration file for hints of pre-built packages in Ubuntu 12.04)
