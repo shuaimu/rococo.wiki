@@ -1,4 +1,6 @@
 
+Just some notes. Not working actually.
+
 ```
 apt-cyg install make
 apt-cyg install pkg-config
