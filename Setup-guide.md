@@ -1,16 +1,13 @@
 Setup guide
 ========
 
-I currently use Ubuntu 15.04 to develop. Recent Ubuntu versions (>=14.04) should also work. Other Debian-based distros should work with no or minor adaption. If you are using or testing on an older version such as 12.04, you probably need to upgrade g++/clang++ to a c++11 compatible version. (See the travis-ci configuration file for hints of pre-built packages in Ubuntu 12.04)
-
-**Warning: This document needs to be updated as the way to run tests changed.**
+**Warning: This repo is deprecated and this document only serves to help you run an old version of the code to generate the results in our paper. Last time I check this runs okay on a Ubuntu 16.10 desktop. When I developed this I used Ubuntu 14.04.**
 
 Retrieve sources
 --------
 
 ````bash
-cd
-git clone --recursive https://github.com/msmummy/rococo.git
+git clone --recursive https://github.com/mpaxos/rococo.git
 ````
 
 Install Dependency
@@ -51,7 +48,9 @@ To compile, first step is to check for library dependency and other stuff.
 
 ````bash
 cd rococo
-./waf configure
+# checkout to a version that runs
+git checkout 1def09d4761c0d4961e786e31467d016d048572b
+./waf configure -t
 ````
 
 Install any software dependencies that is suggested missing.
@@ -80,11 +79,10 @@ The run.py script is the entrance to launch a Rococo trial. Simply try:
 This will launch a trial of two servers both located at localhost. It is equivalent to:
 
 ````bash
-./run.py -f ./config/sample.yml
+./run.py -f config/tpccd-sample.xml
 ````
 
-The tpccd-sample.xml contains most of the configurations in the trial, including number of servers, number of coordinators(clients), the kind of benchmark to run, etc. Generally the contents can explain itself. Another file, hosts-local, is a mapping from hostname used in the former configuration file to the real address that can be used as network message passing. 
-
+The tpccd-sample.xml contains most of the configurations in the trial, including number of servers, number of coordinators(clients), the kind of benchmark to run, etc. The contents of the file are more or less self-explanatory. 
 
 If the trial runs successfully, you should see information such as these scrolling on the screen:
 
